@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ЖезУ · Центр экзаменов</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg width="36" height="36" viewBox="0 0 40 40">
+            <rect width="40" height="40" rx="11" fill="#305be2" />
+            <path
+              d="M6 15L20 8 34 15 20 22Z M11 20V27L20 32 29 27V20L20 25Z"
+              fill="white"
+            /></svg
+          >ЖезУ</strong
+        >
+        <div id="links"></div>
+        <button class="demo" id="language" onclick="switchLanguage()">
+          Қазақша
+        </button>
+      </nav>
+    </header>
+    <main id="app"></main>
+    <script src="lang.js"></script>
+    <script src="written.js"></script>
+    <script src="monitoring.js"></script>
+    <script src="session.js"></script>
+    <script src="app.js"></script>
+    <script src="media.js"></script>
+    <script>
+      location.search === "?student" ? prep() : home();
+    </script>
+  </body>
+</html>
